@@ -1,7 +1,7 @@
 import { resolveInternalUrl } from "@walle/utils";
 
 /**
- * The catalog sections of italiaopensource.com. Each maps a public route segment to an
+ * The catalog sections of the site. Each maps a public route segment to an
  * Astro content collection (defined in src/content.config.ts, synced from
  * awesome-italia-opensource) plus the copy used to present it. Adding a section is a
  * single entry here — the dynamic `[section]` pages pick it up automatically.
