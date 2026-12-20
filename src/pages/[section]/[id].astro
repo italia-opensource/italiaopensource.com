@@ -74,34 +74,28 @@ const badge = badgeOf(sectionKey, data);
 
   <p class="lead">{data.description}</p>
 
-  {
-    factRows.length > 0 && (
-      <dl class="facts">
-        {factRows.map(([label, value]) => (
-          <div class="facts__row">
-            <dt>{label}</dt>
-            <dd>{value}</dd>
-          </div>
-        ))}
-      </dl>
-    )
-  }
+  {factRows.length > 0 && (
+    <dl class="facts">
+      {factRows.map(([label, value]) => (
+        <div class="facts__row">
+          <dt>{label}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
+  )}
 
   <div slot="aside" class="aside">
-    {
-      primary && primary.href && (
-        <Button text={primary.label} href={primary.href} variant="primary" target="_blank" />
-      )
-    }
-    {
-      tags.length > 0 && (
-        <div class="tags">
-          {tags.map((t) => (
-            <span class="tag">#{t}</span>
-          ))}
-        </div>
-      )
-    }
+    {primary && primary.href && (
+      <Button text={primary.label} href={primary.href} variant="primary" target="_blank" />
+    )}
+    {tags.length > 0 && (
+      <div class="tags">
+        {tags.map((t) => (
+          <span class="tag">#{t}</span>
+        ))}
+      </div>
+    )}
   </div>
 </DetailLayout>
 

@@ -27,7 +27,7 @@ const steps = [
     icon: "fa:check-circle",
     title: "Reviewed & published",
     description:
-      "Once approved, your project or community appears on italiaopensource.com automatically.",
+      "Once approved, your project or community appears on this site automatically.",
   },
 ];
 
@@ -76,42 +76,43 @@ const benefits = [
   <SectionFlow title="How contributing works" steps={steps} muted />
 
   <SectionColumns title="Ways to contribute" columns={3} centered={true} minColumnWidth="17rem">
-    {
-      ways.map((w) => (
-        <article class="way">
-          <span class="way__icon" aria-hidden="true">
-            <Icon name={w.icon} size={26} />
-          </span>
-          <h3 class="way__title">{w.title}</h3>
-          <p class="way__desc">{w.description}</p>
-          <Button
-            text={w.cta}
-            href={w.href}
-            variant="primary"
-            class="way__cta"
-            target={w.external ? "_blank" : undefined}
-          />
-        </article>
-      ))
-    }
+    {ways.map((w) => (
+      <article class="way">
+        <span class="way__icon" aria-hidden="true">
+          <Icon name={w.icon} size={26} />
+        </span>
+        <h3 class="way__title">{w.title}</h3>
+        <p class="way__desc">{w.description}</p>
+        <Button
+          text={w.cta}
+          href={w.href}
+          variant="primary"
+          class="way__cta"
+          target={w.external ? "_blank" : undefined}
+        />
+      </article>
+    ))}
   </SectionColumns>
 
   <Section title="Why it's worth it" centered={true}>
     <ul class="benefits">
-      {
-        benefits.map((b) => (
-          <li>
-            <Icon name="fa:check-circle" class="benefits__check" aria-hidden="true" />
-            <span>{b}</span>
-          </li>
-        ))
-      }
+      {benefits.map((b) => (
+        <li>
+          <Icon name="fa:check-circle" class="benefits__check" aria-hidden="true" />
+          <span>{b}</span>
+        </li>
+      ))}
     </ul>
     <p class="benefits__note">
       Every entry lives in the public
-      <a href={awesomeRepo} target="_blank" rel="noopener">awesome-italia-opensource</a> lists. Please
-      read the <a href={contributing} target="_blank" rel="noopener">contributing guidelines</a> before
-      opening a pull request.
+      <a href={awesomeRepo} target="_blank" rel="noopener">
+        awesome-italia-opensource
+      </a>{" "}
+      lists. Please read the{" "}
+      <a href={contributing} target="_blank" rel="noopener">
+        contributing guidelines
+      </a>{" "}
+      before opening a pull request.
     </p>
   </Section>
 

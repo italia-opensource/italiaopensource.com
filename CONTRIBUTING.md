@@ -3,7 +3,7 @@
 ## How to Contribute
 
 - **🚀 I want to add my project or community**: fork [awesome-italia-opensource](https://github.com/italia-opensource/awesome-italia-opensource) and follow its [contributing guidelines](https://github.com/italia-opensource/awesome-italia-opensource/blob/main/CONTRIBUTING.md)
-- **🤝 I want to become a Community Partner**: see [how to become a partner](https://italiaopensource.com/partners/how-to)
+- **🤝 I want to become a Community Partner**: see [how to become a partner](https://italia-opensource.github.io/italiaopensource.com/partners/how-to)
 - **❓ I have a question:** [Open an Issue](https://github.com/italia-opensource/italiaopensource.com/issues/new?template=QUESTION.yml)
 - **🐛 I found a bug:** [Open an Issue](https://github.com/italia-opensource/italiaopensource.com/issues/new?template=BUG_REPORT.yml)
 - **💡 I have an idea:** [Open an Issue](https://github.com/italia-opensource/italiaopensource.com/issues/new?template=FEATURE_REQUEST.yml)

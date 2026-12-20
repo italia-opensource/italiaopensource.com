@@ -33,22 +33,20 @@ const partners = [
 >
   <section class="wrap">
     <ul class="partners">
-      {
-        partners.map((p) => (
-          <li>
-            <a href={resolveInternalUrl(`/communities/${p.slug}`)} class="partner">
-              <img
-                src={`/img/community-partners/${p.img}`}
-                alt={p.alt}
-                loading="lazy"
-                width="220"
-                height="120"
-              />
-              <span class="partner__name">{p.alt}</span>
-            </a>
-          </li>
-        ))
-      }
+      {partners.map((p) => (
+        <li>
+          <a href={resolveInternalUrl(`/communities/${p.slug}`)} class="partner">
+            <img
+              src={resolveInternalUrl(`/img/community-partners/${p.img}`)}
+              alt={p.alt}
+              loading="lazy"
+              width="220"
+              height="120"
+            />
+            <span class="partner__name">{p.alt}</span>
+          </a>
+        </li>
+      ))}
     </ul>
 
     <div class="cta">

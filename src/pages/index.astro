@@ -21,7 +21,7 @@ const cards = await Promise.all(
     <div class="hero__inner">
       <img
         class="hero__logo"
-        src="/img/logo/logo-horizontal-white.svg"
+        src={resolveInternalUrl("/img/logo/logo-horizontal-white.svg")}
         alt="Italia Open Source"
         width="360"
         height="70"
@@ -34,8 +34,11 @@ const cards = await Promise.all(
         <a
           href="https://github.com/italia-opensource/awesome-italia-opensource"
           target="_blank"
-          rel="noopener">awesome-italia-opensource</a
-        > lists.
+          rel="noopener"
+        >
+          awesome-italia-opensource
+        </a>{" "}
+        lists.
       </p>
       <div class="hero__actions">
         <Button
@@ -58,18 +61,16 @@ const cards = await Promise.all(
 
   <section class="sections">
     <ul class="sections__grid">
-      {
-        cards.map((s) => (
-          <li>
-            <a class="sec-card" href={resolveInternalUrl(`/${s.key}`)}>
-              <span class="sec-card__count">{s.count}</span>
-              <h2 class="sec-card__title">{s.label}</h2>
-              <p class="sec-card__desc">{s.description}</p>
-              <span class="sec-card__cta">Browse {s.label} →</span>
-            </a>
-          </li>
-        ))
-      }
+      {cards.map((s) => (
+        <li>
+          <a class="sec-card" href={resolveInternalUrl(`/${s.key}`)}>
+            <span class="sec-card__count">{s.count}</span>
+            <h2 class="sec-card__title">{s.label}</h2>
+            <p class="sec-card__desc">{s.description}</p>
+            <span class="sec-card__cta">Browse {s.label} →</span>
+          </a>
+        </li>
+      ))}
       <li>
         <a class="sec-card" href={resolveInternalUrl("/partners")}>
           <span class="sec-card__count">★</span>
@@ -111,7 +112,8 @@ const cards = await Promise.all(
         <strong>a project everyone can participate in</strong> to discover and
         <strong>enhance Italian open-source projects</strong>. We believe that our community could
         be the starting point for creating an Italian tech system where
-        <strong>knowledge exchange, innovation, and collaboration</strong> are the standard, not the exception.
+        <strong>knowledge exchange, innovation, and collaboration</strong> are the standard, not the
+        exception.
       </p>
     </div>
   </SectionColumns>

@@ -41,13 +41,11 @@ const facets = facetsOf(section.key, sorted);
     />
 
     <ul class="catalog__grid">
-      {
-        sorted.map((entry) => (
-          <li data-filter-item {...filterAttrsOf(section.key, entry.data)}>
-            <CatalogCard {...catalogCardOf(section.key, entry)} />
-          </li>
-        ))
-      }
+      {sorted.map((entry) => (
+        <li data-filter-item {...filterAttrsOf(section.key, entry.data)}>
+          <CatalogCard {...catalogCardOf(section.key, entry)} />
+        </li>
+      ))}
     </ul>
   </section>
 </BaseLayout>
