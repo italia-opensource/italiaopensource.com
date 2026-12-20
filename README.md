@@ -1,8 +1,39 @@
 # Italia Open Source website
 
-The website for [Italia Open Source](https://italiaopensource.com) — the fully open-source platform
-that discovers and explores Italy's tech innovations: open-source projects, tech communities,
-partners and reports.
+> [!IMPORTANT]
+> **This project is archived.** The site stays online as a read-only snapshot at
+> <https://italia-opensource.github.io/italiaopensource.com>, and the repository no longer accepts
+> contributions.
+
+## Why it is archived
+
+I decided to archive Italia Open Source and European Open Source.
+
+The open-source world is changing, and not the way I expected. AI lets anyone create and run
+projects with a speed and a capacity never seen before. Open source grew on community and on the
+exchange of ideas, and that is what produced standards over time, through stable, maintained and
+widespread projects.
+
+Today projects are more and more a one-man show: code published with AI-generated documentation
+for developers and users (the agent will read it anyway), used in 99% of cases only by the
+developer who "built" it. The sense of community and the exchange of ideas are fading.
+
+In my view, Italia Open Source and European Open Source are anachronistic today. This does not
+mean that open source is dead or that there are no valuable projects. I see the flood of new
+projects as a sign of a narrow view of software, because building your own solution now costs
+very little.
+
+Thanks to all the contributors (more than 100 people), to all the projects listed (more than 450)
+over these years, and to the communities and events across Italy we partnered with. All of this
+let me meet many people, learn new things and challenge myself.
+
+Fabrizio Cafolla
+
+## About
+
+The website for [Italia Open Source](https://italia-opensource.github.io/italiaopensource.com), the
+fully open-source platform that discovers and explores Italy's tech innovations: open-source
+projects, tech communities, partners and reports.
 
 Built with the [harness-walle](https://github.com/FabrizioCafolla/harness-walle) Astro design
 system. The catalog data is synced from
@@ -35,8 +66,10 @@ opens a pull request with the updated data.
 
 ## Deploy
 
-Deployed to **GitHub Pages** on every push to `main` (`.github/workflows/deploy.yml`), served on the
-custom domain `italiaopensource.com`. No server-side infrastructure.
+Deployed to **GitHub Pages** on every push to `main` (`.github/workflows/deploy.yml`), served at
+<https://italia-opensource.github.io/italiaopensource.com> under the `/italiaopensource.com` base
+path (`astro.basePath` in `src/configs/app.json`). No custom domain and no server-side
+infrastructure.
 
 ## Design system
 
