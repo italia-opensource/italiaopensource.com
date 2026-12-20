@@ -13,5 +13,8 @@
     "basePath": "/italiaopensource.com",
     "trailingSlash": "never",
     "analyticsScriptContent": ""
+  },
+  "components": {
+    "navbar": "./src/components/ArchivedNavbar.astro"
   }
 }

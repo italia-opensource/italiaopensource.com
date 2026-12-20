@@ -1,0 +1,35 @@
+---
+// Walle's standard navbar with the archive notice above it, on every page.
+// Imported by file path, not from @walle/components, so the override does not resolve to itself.
+import Navbar from "../@walle/components/features/Navbar/Navbar.astro";
+---
+
+<div class="archive-banner" role="note">
+  <p>
+    <strong>Italia Open Source is archived.</strong> This site is a read-only snapshot and is no
+    longer updated.
+    <a href="https://github.com/italia-opensource/italiaopensource.com#why-it-is-archived">
+      Read why
+    </a>
+  </p>
+</div>
+<Navbar {...Astro.props} />
+
+<style>
+  .archive-banner {
+    background: var(--text);
+    color: var(--surface);
+    padding: var(--space-xs) var(--space-md);
+    text-align: center;
+    font-size: var(--font-size-sm);
+  }
+
+  .archive-banner p {
+    margin: 0;
+  }
+
+  .archive-banner a {
+    color: inherit;
+    text-decoration: underline;
+  }
+</style>
