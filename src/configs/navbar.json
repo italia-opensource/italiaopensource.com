@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/navbar.schema.json",
   "logo": {
-    "src": "/img/logo/logo-horizontal.svg",
+    "src": "/italiaopensource.com/img/logo/logo-horizontal.svg",
     "alt": "Italia Open Source",
     "width": 176,
     "height": 34,

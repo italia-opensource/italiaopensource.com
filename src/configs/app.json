@@ -9,8 +9,8 @@
     "language": "en-US"
   },
   "astro": {
-    "baseUrl": "https://italiaopensource.com",
-    "basePath": "/",
+    "baseUrl": "https://italia-opensource.github.io",
+    "basePath": "/italiaopensource.com",
     "trailingSlash": "never",
     "analyticsScriptContent": ""
   }
