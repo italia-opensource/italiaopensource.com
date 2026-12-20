@@ -52,30 +52,29 @@ const datasets = [
       <a
         href="https://github.com/italia-opensource/awesome-italia-opensource/tree/main/awesome/opensource"
         target="_blank"
-        rel="noopener">awesome-italia-opensource</a
-      >.
+        rel="noopener"
+      >
+        awesome-italia-opensource
+      </a>
+      .
     </p>
 
     <div class="report__downloads">
-      {
-        downloads.map((d) => (
-          <Button text={d.label} href={d.href} variant="primary" target="_blank" />
-        ))
-      }
+      {downloads.map((d) => (
+        <Button text={d.label} href={d.href} variant="primary" target="_blank" />
+      ))}
     </div>
 
     <h3 class="report__subhead">Data</h3>
     <ul class="report__data">
-      {
-        datasets.map((d) => (
-          <li>
-            <a href={d.href} target="_blank" rel="noopener">
-              <Icon name="fa:table" aria-hidden="true" />
-              {d.label}
-            </a>
-          </li>
-        ))
-      }
+      {datasets.map((d) => (
+        <li>
+          <a href={d.href} target="_blank" rel="noopener">
+            <Icon name="fa:table" aria-hidden="true" />
+            {d.label}
+          </a>
+        </li>
+      ))}
     </ul>
   </article>
 </BaseLayout>
